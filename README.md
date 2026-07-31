@@ -1,6 +1,6 @@
 # DevOps Directive GitHub Actions Course
 
-This is the companion repo to: [GitHub Actions: Beginner to Pro](https://courses.devopsdirective.com/my-github-action-cicd-learning)
+This is the companion repo to: [GitHub Actions: Beginner to Pro](https://courses.devopsdirective.com/devops-directive-github-actions-course)
 
 [![](./readme-assets/thumbnail-yt.png)](https://youtu.be/Xwpi0ITkL3U)
 
