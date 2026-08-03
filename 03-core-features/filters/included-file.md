@@ -4,4 +4,4 @@ paths:
   # Exclude txt files
   - "!03-core-features/filters/*.txt"
 
-  test push
+Hi hi this should trigger action
